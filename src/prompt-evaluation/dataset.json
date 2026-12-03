@@ -1,0 +1,17 @@
+[
+  {
+    "task": "Parse an AWS S3 bucket name from an S3 URI and extract only the bucket name component",
+    "format": "regex",
+    "solution_criteria": "The regex should correctly extract bucket names from S3 URIs in formats like 's3://my-bucket/key' and 's3://my-bucket' while handling hyphens, numbers, and lowercase letters. Should match AWS S3 bucket naming rules."
+  },
+  {
+    "task": "Create a JSON configuration object for an AWS Lambda function that specifies runtime as Python 3.11, timeout of 60 seconds, memory of 256 MB, and environment variables for API_KEY and DB_HOST",
+    "format": "json",
+    "solution_criteria": "The JSON object should have valid structure with correct key names for Lambda function properties (Runtime, Timeout, MemorySize, Environment/Variables). All values should match the specified parameters and follow AWS CloudFormation or API conventions."
+  },
+  {
+    "task": "Write a Python function that takes an AWS CloudWatch log event as input and extracts the message field, returning it as a string. Handle cases where the message field may not exist by returning an empty string.",
+    "format": "python",
+    "solution_criteria": "Function should correctly parse CloudWatch log event structure, safely extract the 'message' field from nested JSON, handle missing fields gracefully without throwing exceptions, and return a string in all cases."
+  }
+]

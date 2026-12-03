@@ -1,0 +1,38 @@
+{
+  "name": "building-with-the-claude-api-ts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript port of the 'Building with the Claude API' notebooks",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "ac:requests": "tsx src/accessing-claude/001-requests.ts",
+    "ac:requests-exercise": "tsx src/accessing-claude/001-requests-exercise.ts",
+    "ac:system-prompt": "tsx src/accessing-claude/002-system-prompt.ts",
+    "ac:system-prompt-exercise": "tsx src/accessing-claude/002-system-prompt-exercise.ts",
+    "ac:temperature": "tsx src/accessing-claude/003-temperature.ts",
+    "ac:streaming": "tsx src/accessing-claude/004-streaming.ts",
+    "ac:controlling-output": "tsx src/accessing-claude/005-controlling-output.ts",
+    "ac:controlling-output-exercise": "tsx src/accessing-claude/005-controlling-output-exercise.ts",
+    "pe:evals": "tsx src/prompt-evaluation/001-prompt-evals.ts",
+    "pe:grader": "tsx src/prompt-evaluation/001-prompt-evals-grader.ts",
+    "pe:fns": "tsx src/prompt-evaluation/001-prompt-evals-fns.ts",
+    "pe:exercise": "tsx src/prompt-evaluation/001-prompt-evals-exercise.ts",
+    "eng:prompting": "tsx src/prompt-engineering/001-prompting.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "dotenv": "^18.0.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

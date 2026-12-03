@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "72 kg",
+      "goal": "endurance training for marathon",
+      "restrictions": "none"
+    },
+    "solution_criteria": [
+      "Meal plan contains 4-5 meals/snacks distributed throughout the day",
+      "Carbohydrate intake comprises 55-65% of total daily calories to support endurance training",
+      "Total daily calories align with marathon training needs (approximately 2,800-3,200 kcal)",
+      "Plan is presented in compact format with clear meal timing and portion sizes"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete.",
+    "scenario": "Testing with a specific sport athlete (e.g., marathon runner) requiring high carbohydrate intake and specific caloric targets, verifying the plan prioritizes endurance nutrition"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "82 kg",
+      "goal": "strength and muscle gain",
+      "restrictions": "vegan"
+    },
+    "solution_criteria": [
+      "Meal plan covers one full day with at least 4 eating occasions",
+      "Provides minimum 1.6-1.8g protein per kg bodyweight (130-148g total) from vegan sources",
+      "All foods and meals are vegan-compliant with no animal products",
+      "Plan is compact and concise (brief descriptions, not elaborate recipes)"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete.",
+    "scenario": "Testing with a strength/power athlete (e.g., weightlifter) with dietary restrictions (e.g., vegan), ensuring the plan meets protein requirements while accommodating constraints"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "82 kg",
+      "goal": "muscle gain",
+      "restrictions": "none"
+    },
+    "solution_criteria": [
+      "Meal plan includes 4-5 meals/snacks distributed throughout the day",
+      "All meals require minimal cooking time (under 15 minutes prep/cook per meal)",
+      "Caloric and protein intake appropriate for muscle gain goal",
+      "All meals use convenient, shelf-stable, or pre-prepared ingredients"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete.",
+    "scenario": "Testing with a time-constrained athlete (e.g., professional with limited prep time) requiring minimal cooking complexity, validating the plan suggests quick, convenient meal options"
+  }
+]
