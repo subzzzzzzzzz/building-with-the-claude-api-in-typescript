@@ -3,8 +3,8 @@
 import { createReadStream, writeFileSync } from "node:fs";
 import { basename, extname } from "node:path";
 import { toFile } from "@anthropic-ai/sdk";
-import { client, SONNET_45 } from "../shared/index.js";
-import { dataPath } from "./lib.js";
+import { client, SONNET_45 } from "../shared/index";
+import { dataPath } from "./lib";
 
 const BETAS = ["code-execution-2025-08-25", "files-api-2025-04-14"] as const;
 

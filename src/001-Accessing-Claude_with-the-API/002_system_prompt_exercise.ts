@@ -1,5 +1,5 @@
 // Exercise: use a system prompt to make Claude answer with very concise code.
-import { addMessage, chat, type Messages } from "../shared/index.js";
+import { addMessage, chat, type Messages } from "../shared/index";
 
 const messages: Messages = [];
 

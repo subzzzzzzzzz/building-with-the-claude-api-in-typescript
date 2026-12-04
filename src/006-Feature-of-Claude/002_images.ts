@@ -1,7 +1,7 @@
 // Vision: send an image as a base64 content block next to your text prompt.
 import { readFileSync } from "node:fs";
-import { addMessage } from "../shared/index.js";
-import { chat, dataPath } from "./lib.js";
+import { addMessage } from "../shared/index";
+import { chat, dataPath } from "./lib";
 
 // Fire risk assessment prompt (use instead of the simple question below for the full exercise)
 export const firePrompt = `

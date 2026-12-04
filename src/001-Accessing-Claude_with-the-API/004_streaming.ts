@@ -2,7 +2,7 @@
 //
 // Raw events: message_start, content_block_start, content_block_delta,
 // content_block_stop, message_delta, message_stop.
-import { addMessage, client, SONNET, type Messages } from "../shared/index.js";
+import { addMessage, client, SONNET, type Messages } from "../shared/index";
 
 const messages: Messages = [];
 addMessage(messages, "Write a 1 sentence description of a fake database", "user");

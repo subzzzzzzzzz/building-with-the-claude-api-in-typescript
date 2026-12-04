@@ -1,5 +1,5 @@
 // Voyage AI embeddings via the REST API (Anthropic doesn't offer embeddings; it recommends Voyage).
-import "../shared/client.js"; // loads .env
+import "../shared/client"; // loads .env
 
 const BATCH = 128; // Voyage max inputs per request
 

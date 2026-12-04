@@ -8,8 +8,8 @@ import { mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync } from 
 import { dirname, join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { Tool } from "@anthropic-ai/sdk/resources/messages";
-import { addMessage, chatMessage, textOf, type Messages } from "../shared/index.js";
-import { runTools, type ToolRunner } from "../004-Tool-use-with-Claude/tools.js";
+import { addMessage, chatMessage, textOf, type Messages } from "../shared/index";
+import { runTools, type ToolRunner } from "../004-Tool-use-with-Claude/tools";
 
 const sandbox = join(dirname(fileURLToPath(import.meta.url)), "sandbox");
 mkdirSync(sandbox, { recursive: true });

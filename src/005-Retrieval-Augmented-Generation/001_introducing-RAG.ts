@@ -1,6 +1,6 @@
 // Chunking strategies: size-based, structure-based (sentences), and section-based.
-import { chunkByChar, chunkBySection, chunkBySentence } from "./chunking.js";
-import { readReport } from "./paths.js";
+import { chunkByChar, chunkBySection, chunkBySentence } from "./chunking";
+import { readReport } from "./paths";
 
 const text = readReport();
 

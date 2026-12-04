@@ -1,7 +1,7 @@
 // Controlling output: message prefilling + stop sequences.
 //   - prefill: end the messages array with an assistant turn and Claude continues from it
 //   - stop sequences: Claude stops as soon as it would emit one of these strings
-import { addMessage, chat, type Messages } from "../shared/index.js";
+import { addMessage, chat, type Messages } from "../shared/index";
 
 // Prefilling
 let messages: Messages = [];

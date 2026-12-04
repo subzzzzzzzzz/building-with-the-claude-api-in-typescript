@@ -1,12 +1,12 @@
 // Entry point: spawn the document MCP server (plus any extra server scripts) and start the CLI chat.
 //   npx tsx src/007-Model-Context-Protocol/main.ts [extra-server-script.ts ...]
-import "../shared/client.js"; // load .env
+import "../shared/client"; // load .env
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
-import { MCPClient, withClients } from "./mcp-client.js";
-import { Claude } from "./core/claude.js";
-import { CliChat } from "./core/cli-chat.js";
-import { CliApp } from "./core/cli.js";
+import { MCPClient, withClients } from "./mcp-client";
+import { Claude } from "./core/claude";
+import { CliChat } from "./core/cli-chat";
+import { CliApp } from "./core/cli";
 
 const claudeModel = process.env.CLAUDE_MODEL ?? "";
 if (!claudeModel) throw new Error("Error: CLAUDE_MODEL cannot be empty. Update .env");

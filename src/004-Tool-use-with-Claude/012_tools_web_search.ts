@@ -1,7 +1,7 @@
 // The built-in web search tool (executed server-side by Anthropic — no function to write).
 // Your organization must enable it: https://console.anthropic.com/settings/privacy
 import type { WebSearchTool20250305 } from "@anthropic-ai/sdk/resources/messages";
-import { addMessage, chatMessage, type Messages } from "../shared/index.js";
+import { addMessage, chatMessage, type Messages } from "../shared/index";
 
 const webSearchSchema: WebSearchTool20250305 = {
   type: "web_search_20250305",

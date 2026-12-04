@@ -2,13 +2,13 @@
 // reuse the processed prefix — cheaper and faster. Min cacheable prefix is ~1024 tokens.
 // Cache order is tools -> system -> messages; a breakpoint caches everything up to it.
 import type { Tool } from "@anthropic-ai/sdk/resources/messages";
-import { addMessage } from "../shared/index.js";
+import { addMessage } from "../shared/index";
 import {
   addDurationToDatetimeSchema,
   getCurrentDatetimeSchema,
   setReminderSchema,
-} from "../004-Tool-use-with-Claude/tools.js";
-import { chat, readData } from "./lib.js";
+} from "../004-Tool-use-with-Claude/tools";
+import { chat, readData } from "./lib";
 
 const codePrompt = readData("code_prompt.txt"); // ~6k tokens
 

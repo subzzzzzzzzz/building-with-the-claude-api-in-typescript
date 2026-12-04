@@ -1,7 +1,7 @@
 // Combine model grading with code-based syntax validation (JSON / Python / Regex).
-import { readJson } from "../shared/index.js";
-import { gradeByModel, gradeSyntax, runEval, runPromptCodeOnly, type TestCase } from "./lib.js";
-import { dataPath } from "./paths.js";
+import { readJson } from "../shared/index";
+import { gradeByModel, gradeSyntax, runEval, runPromptCodeOnly, type TestCase } from "./lib";
+import { dataPath } from "./paths";
 
 const dataset = readJson<TestCase[]>(dataPath("dataset_code.json"));
 

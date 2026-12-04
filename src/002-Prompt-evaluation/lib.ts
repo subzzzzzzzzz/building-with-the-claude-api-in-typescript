@@ -1,6 +1,6 @@
 // Shared pieces for the module-002 eval scripts (the notebooks re-paste these in every file).
 import { spawnSync } from "node:child_process";
-import { chat, HAIKU, mean, type Messages } from "../shared/index.js";
+import { chat, HAIKU, mean, type Messages } from "../shared/index";
 
 export interface TestCase {
   task: string;

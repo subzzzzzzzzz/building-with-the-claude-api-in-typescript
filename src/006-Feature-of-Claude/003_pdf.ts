@@ -1,7 +1,7 @@
 // PDF support: same shape as images but with a `document` block and media_type application/pdf.
 import { readFileSync } from "node:fs";
-import { addMessage, textOf } from "../shared/index.js";
-import { chat, dataPath } from "./lib.js";
+import { addMessage, textOf } from "../shared/index";
+import { chat, dataPath } from "./lib";
 
 const fileBytes = readFileSync(dataPath("earth.pdf")).toString("base64");
 

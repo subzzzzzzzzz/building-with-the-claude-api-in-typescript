@@ -2,7 +2,7 @@
 // (Python used prompt_toolkit's live completion menu; Node's readline supports Tab completion.)
 import { createInterface, type Interface } from "node:readline/promises";
 import type { Prompt } from "@modelcontextprotocol/sdk/types.js";
-import type { CliChat } from "./cli-chat.js";
+import type { CliChat } from "./cli-chat";
 
 export class CliApp {
   private resources: string[] = [];

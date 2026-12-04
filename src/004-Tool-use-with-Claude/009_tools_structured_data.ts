@@ -1,7 +1,7 @@
 // Structured data via tools: force a tool call with tool_choice and read `input` as your JSON.
 // More reliable than prefill + stop sequences, at the cost of a bit more setup.
-import { addMessage, chatMessage, textOf, type Messages } from "../shared/index.js";
-import { articleSummarySchema } from "./tools.js";
+import { addMessage, chatMessage, textOf, type Messages } from "../shared/index";
+import { articleSummarySchema } from "./tools";
 
 let messages: Messages = [];
 addMessage(

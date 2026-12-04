@@ -1,6 +1,6 @@
 // Claude-powered retrieval helpers: reranking and contextual retrieval.
-import { chat, HAIKU, type Messages } from "../shared/index.js";
-import type { Doc } from "./indexes.js";
+import { chat, HAIKU, type Messages } from "../shared/index";
+import type { Doc } from "./indexes";
 
 /** Ask Claude to pick and order the k most relevant documents; returns their ids. */
 export async function rerankerFn(docs: Doc[], queryText: string, k: number): Promise<string[]> {

@@ -1,12 +1,12 @@
 // Contextual retrieval: before indexing, ask Claude to write a short blurb that situates each chunk
 // within the whole document, and prepend it to the chunk.
-import { chunkBySection } from "./chunking.js";
-import { addContext, rerankerFn } from "./claude.js";
-import { generateEmbedding } from "./embeddings.js";
-import { BM25Index, VectorIndex } from "./indexes.js";
-import { readReport } from "./paths.js";
-import { Retriever } from "./retriever.js";
-import { mapLimit } from "../shared/index.js";
+import { chunkBySection } from "./chunking";
+import { addContext, rerankerFn } from "./claude";
+import { generateEmbedding } from "./embeddings";
+import { BM25Index, VectorIndex } from "./indexes";
+import { readReport } from "./paths";
+import { Retriever } from "./retriever";
+import { mapLimit } from "../shared/index";
 
 const reportText = readReport();
 const chunks = chunkBySection(reportText);

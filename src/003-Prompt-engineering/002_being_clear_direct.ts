@@ -1,7 +1,7 @@
 // Technique: be clear and direct. Lead with an action verb and state the task.
-import { addMessage, chat, type Messages } from "../shared/index.js";
-import { PromptEvaluator, type PromptInputs } from "./evaluator.js";
-import { dataPath, outputPath, regen } from "./paths.js";
+import { addMessage, chat, type Messages } from "../shared/index";
+import { PromptEvaluator, type PromptInputs } from "./evaluator";
+import { dataPath, outputPath, regen } from "./paths";
 
 // Increase maxConcurrentTasks for more concurrency, but beware of rate limit errors!
 const evaluator = new PromptEvaluator(1);

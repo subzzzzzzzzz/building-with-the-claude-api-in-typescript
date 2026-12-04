@@ -1,6 +1,6 @@
 // Routing workflow: a classifier step picks which specialised handler runs.
 //   Input -> [Router] -> technical | billing | general
-import { chatJson, chat, HAIKU } from "../shared/index.js";
+import { chatJson, chat, HAIKU } from "../shared/index";
 
 type Route = "technical" | "billing" | "general";
 

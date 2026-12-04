@@ -1,7 +1,7 @@
 // Extended thinking: Claude "reasons on scratch paper" before answering. You get `thinking` blocks
 // (with a signature) followed by the normal text answer. budget_tokens must be >= 1024 and < max_tokens.
-import { addMessage } from "../shared/index.js";
-import { chat } from "./lib.js";
+import { addMessage } from "../shared/index";
+import { chat } from "./lib";
 
 // Magic string that makes Claude return a *redacted_thinking* block (for testing your handling of it)
 const thinkingTestStr =

@@ -1,8 +1,8 @@
 // The 5-step RAG flow: chunk -> embed -> store -> embed the question -> similarity search.
-import { chunkBySection } from "./chunking.js";
-import { generateEmbedding } from "./embeddings.js";
-import { VectorIndex } from "./indexes.js";
-import { readReport } from "./paths.js";
+import { chunkBySection } from "./chunking";
+import { generateEmbedding } from "./embeddings";
+import { VectorIndex } from "./indexes";
+import { readReport } from "./paths";
 
 // 1. Chunk the text by section
 const chunks = chunkBySection(readReport());

@@ -1,8 +1,8 @@
 // Technique: be specific. Add process steps (reasoning path) or quality guidelines.
 // The notebook also keeps a "Guidelines" variant; it is included below as GUIDELINES.
-import { addMessage, chat, type Messages } from "../shared/index.js";
-import { PromptEvaluator, type PromptInputs } from "./evaluator.js";
-import { dataPath, outputPath, regen } from "./paths.js";
+import { addMessage, chat, type Messages } from "../shared/index";
+import { PromptEvaluator, type PromptInputs } from "./evaluator";
+import { dataPath, outputPath, regen } from "./paths";
 
 // Increase maxConcurrentTasks for more concurrency, but beware of rate limit errors!
 const evaluator = new PromptEvaluator(1);

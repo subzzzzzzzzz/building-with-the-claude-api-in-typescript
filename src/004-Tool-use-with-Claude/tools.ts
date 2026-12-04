@@ -1,7 +1,7 @@
 // Tools shared by the module-004 scripts: functions + JSON schemas + a dispatcher.
 import type { Tool, ToolUseBlock, ToolResultBlockParam, Message, ToolUnion } from "@anthropic-ai/sdk/resources/messages";
-import { addMessage, chatMessage, textOf, type Messages } from "../shared/index.js";
-import { strftime, strptime } from "./datetime.js";
+import { addMessage, chatMessage, textOf, type Messages } from "../shared/index";
+import { strftime, strptime } from "./datetime";
 
 // ---- functions ------------------------------------------------------------------------------
 

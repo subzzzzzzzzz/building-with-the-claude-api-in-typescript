@@ -1,7 +1,7 @@
 // Parallelization workflow. Two variants:
 //   Sectioning: split a task into independent chunks, run them concurrently, then aggregate.
 //   Voting:     run the SAME task several times and aggregate for confidence.
-import { chat, chatJson, HAIKU, mapLimit } from "../shared/index.js";
+import { chat, chatJson, HAIKU, mapLimit } from "../shared/index";
 
 const ask = (prompt: string) => chat([{ role: "user", content: prompt }], { model: HAIKU, maxTokens: 800 });
 

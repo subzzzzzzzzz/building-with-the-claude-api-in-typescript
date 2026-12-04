@@ -1,10 +1,10 @@
 // Reranking: after hybrid retrieval, let Claude re-order the candidates.
-import { chunkBySection } from "./chunking.js";
-import { rerankerFn } from "./claude.js";
-import { generateEmbedding } from "./embeddings.js";
-import { BM25Index, VectorIndex } from "./indexes.js";
-import { readReport } from "./paths.js";
-import { Retriever } from "./retriever.js";
+import { chunkBySection } from "./chunking";
+import { rerankerFn } from "./claude";
+import { generateEmbedding } from "./embeddings";
+import { BM25Index, VectorIndex } from "./indexes";
+import { readReport } from "./paths";
+import { Retriever } from "./retriever";
 
 const chunks = chunkBySection(readReport());
 

@@ -2,7 +2,7 @@ import { describe, it, expect } from "vitest";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { binaryDocumentToMarkdown, documentPathToMarkdown } from "../tools/document.js";
+import { binaryDocumentToMarkdown, documentPathToMarkdown } from "../tools/document";
 
 const FIXTURES = join(import.meta.dirname, "fixtures");
 const DOCX = join(FIXTURES, "mcp_docs.docx");

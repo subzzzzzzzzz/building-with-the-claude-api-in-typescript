@@ -4,9 +4,9 @@
 import { mkdirSync, writeFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
-import { addMessage, type Messages } from "../shared/index.js";
-import { runConversation, type ToolRunner } from "./tools.js";
-import { TextEditorTool } from "./text-editor.js";
+import { addMessage, type Messages } from "../shared/index";
+import { runConversation, type ToolRunner } from "./tools";
+import { TextEditorTool } from "./text-editor";
 
 const sandbox = join(dirname(fileURLToPath(import.meta.url)), "sandbox");
 mkdirSync(sandbox, { recursive: true });

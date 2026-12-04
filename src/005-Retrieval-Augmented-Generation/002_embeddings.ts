@@ -1,7 +1,7 @@
 // Generate an embedding for a document chunk (needs VOYAGE_API_KEY).
-import { chunkBySection } from "./chunking.js";
-import { generateEmbedding } from "./embeddings.js";
-import { readReport } from "./paths.js";
+import { chunkBySection } from "./chunking";
+import { generateEmbedding } from "./embeddings";
+import { readReport } from "./paths";
 
 const chunks = chunkBySection(readReport());
 const embedding = await generateEmbedding(chunks[0]!);

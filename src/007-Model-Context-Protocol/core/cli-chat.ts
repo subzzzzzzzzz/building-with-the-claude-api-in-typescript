@@ -1,9 +1,9 @@
 // Chat with "@doc" mentions (resources) and "/command doc" prompts (MCP prompts).
 import type { MessageParam } from "@anthropic-ai/sdk/resources/messages";
 import type { Prompt, PromptMessage } from "@modelcontextprotocol/sdk/types.js";
-import type { MCPClient } from "../mcp-client.js";
-import { Chat } from "./chat.js";
-import type { Claude } from "./claude.js";
+import type { MCPClient } from "../mcp-client";
+import { Chat } from "./chat";
+import type { Claude } from "./claude";
 
 export class CliChat extends Chat {
   constructor(

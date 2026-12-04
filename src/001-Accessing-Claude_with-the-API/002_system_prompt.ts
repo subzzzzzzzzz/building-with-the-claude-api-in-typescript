@@ -1,5 +1,5 @@
 // System prompts steer *how* Claude responds (role, tone, constraints).
-import { addMessage, chat, type Messages } from "../shared/index.js";
+import { addMessage, chat, type Messages } from "../shared/index";
 
 const messages: Messages = [];
 

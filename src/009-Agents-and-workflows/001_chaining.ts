@@ -2,7 +2,7 @@
 //
 // Chaining workflow: a fixed sequence of Claude calls; each step's output feeds the next.
 //   Input -> [Draft] -> [Review] -> [Polish] -> Output
-import { chat, HAIKU } from "../shared/index.js";
+import { chat, HAIKU } from "../shared/index";
 
 const ask = (prompt: string, system?: string) =>
   chat([{ role: "user", content: prompt }], { model: HAIKU, maxTokens: 1500, ...(system ? { system } : {}) });

@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeAll, afterAll } from "vitest";
 import { join } from "node:path";
-import { MCPClient } from "../src/007-Model-Context-Protocol/mcp-client.js";
+import { MCPClient } from "../src/007-Model-Context-Protocol/mcp-client";
 
 const serverPath = join(import.meta.dirname, "../src/007-Model-Context-Protocol/server.ts");
 const client = new MCPClient(process.execPath, ["--import", "tsx", serverPath]);

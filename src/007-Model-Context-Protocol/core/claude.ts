@@ -1,6 +1,6 @@
 import Anthropic from "@anthropic-ai/sdk";
 import type { Message, MessageCreateParamsNonStreaming, MessageParam, ToolUnion } from "@anthropic-ai/sdk/resources/messages";
-import { textOf } from "../../shared/chat.js";
+import { textOf } from "../../shared/chat";
 
 export class Claude {
   private client = new Anthropic();

@@ -1,7 +1,7 @@
 // A minimal eval loop: run_prompt -> run_test_case (grading is a TODO, fixed score) -> run_eval.
-import { readJson } from "../shared/index.js";
-import { runEval, runPromptPlain, type TestCase } from "./lib.js";
-import { dataPath } from "./paths.js";
+import { readJson } from "../shared/index";
+import { runEval, runPromptPlain, type TestCase } from "./lib";
+import { dataPath } from "./paths";
 
 const dataset = readJson<TestCase[]>(dataPath("dataset.json"));
 

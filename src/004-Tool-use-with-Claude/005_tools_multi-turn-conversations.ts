@@ -1,7 +1,7 @@
 // Some questions need several tool calls in sequence ("What day is 103 days from today?").
 // First turn only: show that Claude asks for the first tool and we append its message.
-import { addMessage, chatMessage, type Messages } from "../shared/index.js";
-import { getCurrentDatetimeSchema } from "./tools.js";
+import { addMessage, chatMessage, type Messages } from "../shared/index";
+import { getCurrentDatetimeSchema } from "./tools";
 
 const messages: Messages = [];
 addMessage(messages, "Whats the current time in HH:MM:SS format?", "user");

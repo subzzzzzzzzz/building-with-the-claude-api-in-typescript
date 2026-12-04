@@ -1,8 +1,8 @@
 // Citations: enable them on a document block and Claude's text blocks come back with
 // `citations` pointing at the exact passages (char ranges for text, page ranges for PDFs).
 import { readFileSync } from "node:fs";
-import { addMessage } from "../shared/index.js";
-import { chat, dataPath, readData } from "./lib.js";
+import { addMessage } from "../shared/index";
+import { chat, dataPath, readData } from "./lib";
 
 const articleText = readData("earth_article.txt");
 const usePdf = process.argv.includes("--pdf");

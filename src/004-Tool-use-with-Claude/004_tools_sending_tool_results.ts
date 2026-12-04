@@ -1,6 +1,6 @@
 // Execute the requested tool and send a tool_result back in a user message.
-import { client, SONNET, type Messages } from "../shared/index.js";
-import { getCurrentDatetime, getCurrentDatetimeSchema } from "./tools.js";
+import { client, SONNET, type Messages } from "../shared/index";
+import { getCurrentDatetime, getCurrentDatetimeSchema } from "./tools";
 
 const messages: Messages = [{ role: "user", content: "What is the exact time, formatted as HH:MM:SS?" }];
 const tools = [getCurrentDatetimeSchema];

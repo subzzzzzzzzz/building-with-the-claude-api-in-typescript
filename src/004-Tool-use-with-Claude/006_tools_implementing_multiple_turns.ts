@@ -1,6 +1,6 @@
 // A conversation loop that runs until Claude stops requesting tools.
-import { addMessage, type Messages } from "../shared/index.js";
-import { getCurrentDatetime, getCurrentDatetimeSchema, runConversation, type ToolRunner } from "./tools.js";
+import { addMessage, type Messages } from "../shared/index";
+import { getCurrentDatetime, getCurrentDatetimeSchema, runConversation, type ToolRunner } from "./tools";
 
 const run: ToolRunner = (name, input) => {
   if (name === "get_current_datetime") return getCurrentDatetime(input.date_format);

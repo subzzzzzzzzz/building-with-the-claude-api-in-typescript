@@ -1,7 +1,7 @@
 // BM25 lexical search: great for exact tokens (IDs, error codes) that embeddings blur.
-import { chunkBySection } from "./chunking.js";
-import { BM25Index } from "./indexes.js";
-import { readReport } from "./paths.js";
+import { chunkBySection } from "./chunking";
+import { BM25Index } from "./indexes";
+import { readReport } from "./paths";
 
 const store = new BM25Index();
 for (const chunk of chunkBySection(readReport())) store.addDocument({ content: chunk });

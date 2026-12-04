@@ -1,5 +1,5 @@
 // Basic API requests and multi-turn conversations: Claude is stateless, so we resend the history.
-import { addUserMessage, addAssistantMessage, chat, type Messages } from "../shared/index.js";
+import { addUserMessage, addAssistantMessage, chat, type Messages } from "../shared/index";
 
 const messages: Messages = [];
 

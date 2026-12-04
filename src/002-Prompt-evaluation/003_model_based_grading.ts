@@ -1,7 +1,7 @@
 // Model-based grading: a second Claude call scores the first one's output.
-import { readJson } from "../shared/index.js";
-import { gradeByModel, runEval, runPromptPlain, type TestCase } from "./lib.js";
-import { dataPath } from "./paths.js";
+import { readJson } from "../shared/index";
+import { gradeByModel, runEval, runPromptPlain, type TestCase } from "./lib";
+import { dataPath } from "./paths";
 
 const dataset = readJson<TestCase[]>(dataPath("dataset.json"));
 

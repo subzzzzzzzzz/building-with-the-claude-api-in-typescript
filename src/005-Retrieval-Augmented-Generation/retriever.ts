@@ -1,7 +1,7 @@
 // Hybrid retriever: fan a query out to several indexes and merge with Reciprocal Rank Fusion (RRF),
 // optionally followed by an LLM reranker.
 import { randomBytes } from "node:crypto";
-import type { Doc, SearchIndex, SearchResult } from "./indexes.js";
+import type { Doc, SearchIndex, SearchResult } from "./indexes";
 
 export type RerankerFn = (docs: Doc[], queryText: string, k: number) => Promise<string[]>;
 

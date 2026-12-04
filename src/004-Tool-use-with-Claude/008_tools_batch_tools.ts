@@ -1,13 +1,13 @@
 // Claude *can* emit several tool_use blocks per turn, but often doesn't. A "batch tool" nudges it
 // to group independent calls into one invocation.
-import { addMessage, type Messages } from "../shared/index.js";
+import { addMessage, type Messages } from "../shared/index";
 import {
   addDurationToDatetimeSchema,
   batchToolSchema,
   getCurrentDatetimeSchema,
   runConversation,
   setReminderSchema,
-} from "./tools.js";
+} from "./tools";
 
 const messages: Messages = [];
 addMessage(

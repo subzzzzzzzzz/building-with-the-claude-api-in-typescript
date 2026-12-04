@@ -1,5 +1,5 @@
 import type { MessageParam, Message, ContentBlock, TextBlock, ToolUnion, ToolChoice } from "@anthropic-ai/sdk/resources/messages";
-import { client, SONNET } from "./client.js";
+import { client, SONNET } from "./client";
 
 export type Messages = MessageParam[];
 

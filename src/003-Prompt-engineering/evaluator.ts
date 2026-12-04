@@ -1,8 +1,8 @@
 // TypeScript port of the PromptEvaluator class from module 003.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
-import { chat, HAIKU, mapLimit, mean, dedent, render, type Messages } from "../shared/index.js";
-import { generatePromptEvaluationReport } from "./report.js";
+import { chat, HAIKU, mapLimit, mean, dedent, render, type Messages } from "../shared/index";
+import { generatePromptEvaluationReport } from "./report";
 
 export type PromptInputs = Record<string, string>;
 

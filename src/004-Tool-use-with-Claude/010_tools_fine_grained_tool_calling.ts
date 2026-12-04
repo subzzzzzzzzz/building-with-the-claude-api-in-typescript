@@ -2,7 +2,7 @@
 // Without the beta flag the API buffers a complete, validated JSON object before streaming it;
 // with it, you get partial JSON immediately (which may be invalid/incomplete).
 import type { BetaMessageParam, BetaToolUnion } from "@anthropic-ai/sdk/resources/beta/messages";
-import { client, SONNET } from "../shared/index.js";
+import { client, SONNET } from "../shared/index";
 
 const saveArticleSchema: BetaToolUnion = {
   name: "save_article",

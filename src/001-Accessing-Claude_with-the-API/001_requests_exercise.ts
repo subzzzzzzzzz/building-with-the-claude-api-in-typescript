@@ -1,6 +1,6 @@
 // Exercise: an interactive chatbot built on the messages API. Ctrl+C / Ctrl+D to quit.
 import { createInterface } from "node:readline/promises";
-import { addMessage, chat, type Messages } from "../shared/index.js";
+import { addMessage, chat, type Messages } from "../shared/index";
 
 const rl = createInterface({ input: process.stdin, output: process.stdout });
 const messages: Messages = [];

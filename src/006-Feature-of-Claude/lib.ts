@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import type { Message, MessageCreateParamsNonStreaming, ToolUnion } from "@anthropic-ai/sdk/resources/messages";
-import { client, SONNET_45, type Messages } from "../shared/index.js";
+import { client, SONNET_45, type Messages } from "../shared/index";
 
 const here = dirname(fileURLToPath(import.meta.url));
 export const dataPath = (...p: string[]) => join(here, "data", ...p);

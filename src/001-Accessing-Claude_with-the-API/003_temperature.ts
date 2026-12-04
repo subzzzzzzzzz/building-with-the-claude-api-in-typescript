@@ -1,5 +1,5 @@
 // Temperature controls randomness: low (~0.2) is focused/deterministic, high (~0.8+) is diverse/creative.
-import { addMessage, chat, type Messages } from "../shared/index.js";
+import { addMessage, chat, type Messages } from "../shared/index";
 
 for (const temperature of [0.0, 1.0]) {
   const messages: Messages = [];

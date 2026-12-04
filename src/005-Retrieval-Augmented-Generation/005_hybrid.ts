@@ -1,9 +1,9 @@
 // Hybrid search: BM25 + vector indexes merged with Reciprocal Rank Fusion.
-import { chunkBySection } from "./chunking.js";
-import { generateEmbedding } from "./embeddings.js";
-import { BM25Index, VectorIndex } from "./indexes.js";
-import { readReport } from "./paths.js";
-import { Retriever } from "./retriever.js";
+import { chunkBySection } from "./chunking";
+import { generateEmbedding } from "./embeddings";
+import { BM25Index, VectorIndex } from "./indexes";
+import { readReport } from "./paths";
+import { Retriever } from "./retriever";
 
 const chunks = chunkBySection(readReport());
 

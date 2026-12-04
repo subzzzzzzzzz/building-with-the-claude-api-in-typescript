@@ -2,15 +2,15 @@ import { describe, it, expect, beforeEach, afterEach } from "vitest";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { render, dedent, mapLimit } from "../src/shared/util.js";
-import { strftime, strptime } from "../src/004-Tool-use-with-Claude/datetime.js";
-import { addDurationToDatetime, getCurrentDatetime, runBatch } from "../src/004-Tool-use-with-Claude/tools.js";
-import { TextEditorTool } from "../src/004-Tool-use-with-Claude/text-editor.js";
-import { chunkByChar, chunkBySection, chunkBySentence } from "../src/005-Retrieval-Augmented-Generation/chunking.js";
-import { BM25Index, VectorIndex, cosineDistance } from "../src/005-Retrieval-Augmented-Generation/indexes.js";
-import { Retriever } from "../src/005-Retrieval-Augmented-Generation/retriever.js";
-import { validateJson, validateRegex, validatePython } from "../src/002-Prompt-evaluation/lib.js";
-import { generatePromptEvaluationReport } from "../src/003-Prompt-engineering/report.js";
+import { render, dedent, mapLimit } from "../src/shared/util";
+import { strftime, strptime } from "../src/004-Tool-use-with-Claude/datetime";
+import { addDurationToDatetime, getCurrentDatetime, runBatch } from "../src/004-Tool-use-with-Claude/tools";
+import { TextEditorTool } from "../src/004-Tool-use-with-Claude/text-editor";
+import { chunkByChar, chunkBySection, chunkBySentence } from "../src/005-Retrieval-Augmented-Generation/chunking";
+import { BM25Index, VectorIndex, cosineDistance } from "../src/005-Retrieval-Augmented-Generation/indexes";
+import { Retriever } from "../src/005-Retrieval-Augmented-Generation/retriever";
+import { validateJson, validateRegex, validatePython } from "../src/002-Prompt-evaluation/lib";
+import { generatePromptEvaluationReport } from "../src/003-Prompt-engineering/report";
 
 describe("shared util", () => {
   it("render substitutes placeholders in one pass and unescapes braces", () => {

@@ -1,7 +1,7 @@
 import type { MessageParam } from "@anthropic-ai/sdk/resources/messages";
-import type { MCPClient } from "../mcp-client.js";
-import type { Claude } from "./claude.js";
-import { ToolManager } from "./tools.js";
+import type { MCPClient } from "../mcp-client";
+import type { Claude } from "./claude";
+import { ToolManager } from "./tools";
 
 export class Chat {
   messages: MessageParam[] = [];

@@ -1,6 +1,6 @@
 // Tool discovery + execution across multiple MCP clients.
 import type { Message, Tool as AnthropicTool, ToolResultBlockParam, ToolUseBlock } from "@anthropic-ai/sdk/resources/messages";
-import type { MCPClient } from "../mcp-client.js";
+import type { MCPClient } from "../mcp-client";
 
 export class ToolManager {
   /** Collect tools from every client in Anthropic's tool format. */

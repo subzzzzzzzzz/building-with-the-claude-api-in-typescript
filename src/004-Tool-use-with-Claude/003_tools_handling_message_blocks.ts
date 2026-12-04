@@ -1,6 +1,6 @@
 // With tools, responses are multi-block messages (text + tool_use). Append the *whole* content back.
-import { client, SONNET, type Messages } from "../shared/index.js";
-import { getCurrentDatetimeSchema } from "./tools.js";
+import { client, SONNET, type Messages } from "../shared/index";
+import { getCurrentDatetimeSchema } from "./tools";
 
 const messages: Messages = [{ role: "user", content: "What is the exact time, formatted as HH:MM:SS?" }];
 

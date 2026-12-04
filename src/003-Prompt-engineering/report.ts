@@ -1,5 +1,5 @@
-import { mean } from "../shared/index.js";
-import type { EvaluationResult } from "./evaluator.js";
+import { mean } from "../shared/index";
+import type { EvaluationResult } from "./evaluator";
 
 const esc = (s: unknown) =>
   String(s).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
