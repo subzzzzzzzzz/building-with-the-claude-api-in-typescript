@@ -4,7 +4,7 @@ import Anthropic from "@anthropic-ai/sdk";
 export type Message = Anthropic.MessageParam;
 
 /** Model used by the "Accessing Claude with the API" notebooks. */
-export const SONNET = "claude-sonnet-4-5-20250929";
+export const SONNET = "claude-sonnet-5-5";
 /** Model used by the evaluation / prompt-engineering notebooks. */
 export const HAIKU = "claude-haiku-4-5";
 
