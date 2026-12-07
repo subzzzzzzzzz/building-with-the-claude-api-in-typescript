@@ -13,6 +13,7 @@
     "start": "tsx",
     "mcp:chat": "tsx src/007-Model-Context-Protocol/main.ts",
     "mcp:server": "tsx src/007-Model-Context-Protocol/server.ts",
+    "mcp:inspect": "mcp-inspector tsx src/007-Model-Context-Protocol/server.ts",
     "mcp:docs-server": "tsx src/008-Anthropic-Apps/app-starter/main.ts"
   },
   "dependencies": {
